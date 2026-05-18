@@ -1,0 +1,16 @@
+{
+  "name": "meteo-demo",
+  "version": "1.0.0",
+  "description": "Simulação de Monitoramento Meteorológico com PM2",
+  "main": "receptor.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.js",
+    "monit": "pm2 monit",
+    "painel": "node dashboard.js",
+    "stop": "pm2 stop all",
+    "kill": "pm2 kill"
+  },
+  "dependencies": {
+    "pm2": "^5.3.1"
+  }
+}
